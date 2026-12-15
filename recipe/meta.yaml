@@ -3,7 +3,7 @@
 
 package:
   name: r-tablehtml
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2fd9721c4514e73e37fc6fc274bf92ab498af601948f33b8f185827a6bda9996
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
